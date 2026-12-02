@@ -1,0 +1,77 @@
+{
+  "source": "FWUP0017.DAT",
+  "sha256": "114e1d69f5bb38bb80d0a68432347dc16dd392632316fff5d247d132fb984511",
+  "kind": "LENGTH=",
+  "sections": [
+    {
+      "index": 0,
+      "headerOffset": 0,
+      "dataOffset": 256,
+      "length": 6674432,
+      "version": "C793A-v84",
+      "dvr": "1.12",
+      "flashOffset": 0,
+      "expectedSum": 820395165,
+      "actualSum": 820395165,
+      "sumMatches": true,
+      "headerLine": "LENGTH=6674432 C793A VER=C793A-v84 DVR=1.12 SUM=820395165 ND1 IPL PTBL A9262",
+      "file": "section_00_0x100.bin"
+    },
+    {
+      "index": 1,
+      "headerOffset": 6674692,
+      "dataOffset": 6674944,
+      "length": 13550592,
+      "version": "C793A-v84",
+      "dvr": "1.12",
+      "flashOffset": 19922944,
+      "expectedSum": 1020764480,
+      "actualSum": 1020764480,
+      "sumMatches": true,
+      "headerLine": "LENGTH=13550592 C793A VER=C793A-v84 DVR=1.12 SUM=1020764480 OFFSET=19922944",
+      "file": "section_01_0x65da00.bin"
+    },
+    {
+      "index": 2,
+      "headerOffset": 20225540,
+      "dataOffset": 20225792,
+      "length": 131072,
+      "version": "C793A-v84",
+      "dvr": "1.12",
+      "flashOffset": 0,
+      "expectedSum": 3719956,
+      "actualSum": 3719956,
+      "sumMatches": true,
+      "headerLine": "LENGTH=131072 C793A VER=C793A-v84 DVR=1.12 SUM=3719956",
+      "file": "section_02_0x1349f00.bin"
+    },
+    {
+      "index": 3,
+      "headerOffset": 20356869,
+      "dataOffset": 20357120,
+      "length": 4096,
+      "version": "C793A-v84",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2523,
+      "actualSum": 2523,
+      "sumMatches": true,
+      "headerLine": "LENGTH=4096  C793A VER=C793A-v84 SUM=2523",
+      "file": "section_03_0x136a000.bin"
+    },
+    {
+      "index": 4,
+      "headerOffset": 20361222,
+      "dataOffset": 20361472,
+      "length": 23808,
+      "version": "C793A-v84",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2371904,
+      "actualSum": 2371904,
+      "sumMatches": true,
+      "headerLine": "LENGTH=23808  C793A VER=C793A-v84 SUM=2371904",
+      "file": "section_04_0x136b100.bin"
+    }
+  ]
+}
